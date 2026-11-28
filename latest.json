@@ -1,11 +1,11 @@
 {
-    "version":  "0.3.1",
+    "version":  "0.3.2",
     "notes":  "- Every dashboard chart has a More charts menu: heatmap of busy days, area, stacked area, smooth and step lines, 100% stacked, pie, rose, lollipop, funnel, radar and sunburst\n- Tick Show values on the chart, Average line (with highest and lowest marked) or Compare with last month (dotted line behind)\n- Pick a colour set for each chart; your choice is saved with the view\n- The lock screen now shows the RocketSales logo, the time, the quote of the day and moving waves in your theme colour\n- Freeze a column in any grid: hover a column title and click the small pin. It stays in view while you scroll sideways, and is remembered for next time",
-    "pub_date":  "2026-11-27T09:47:16Z",
+    "pub_date":  "2026-11-28T05:15:43Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTm1JS2dOQ1JpZ210V1M4b0NCb3dlVTBxRFd2Z0IrUVE5aWpDQnhsN1BrR1A1ZTFMT01Ud3Foek1GanNsRzZ5OTl6TDRiS2ZXZkRFZnQxOHNUYTlVckJ1Z3dJdjIwSFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzcyODM1CWZpbGU6Um9ja2V0U2FsZXMgUGhhcm1hIEFJIFBvd2VyZWQgU0ZBIFNvbHV0aW9uXzAuMy4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuMQpzcWpvVm9Za2lMZFlrc096Z2ZTRDMyV0VkdDhNYWJvMS9hOTF4R0RQdzFoc2xYTTJIMi9pU0ZOeStYaU1ucnVvcG1mR0N3ZEJCY2UyVWpvejNEazZCQT09Cg==",
-                                             "url":  "https://raw.githubusercontent.com/abtpltd/RocketSalesDesktop-updates/master/releases/0.3.1/RocketSales-Desktop-0.3.1-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTm1JS2dOQ1JpZ3RiRGgxeDJ2TlhQamR6VlJ0QzhCUlI5R1ludVp2VnJqRlQyb09FNWYxT2pEREdrN1Y2TTNwOTVtaHRqb09SMzZneUVtYWwxNEM5eS8rTU5GTlZrckFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODQyOTQzCWZpbGU6Um9ja2V0U2FsZXMgUGhhcm1hIEFJIFBvd2VyZWQgU0ZBIFNvbHV0aW9uXzAuMy4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuMgp5TjBraXRKazArUE1UaUtvaldjVzhxNEZrNHExQnNsUlpaY1pSNDgyNFJHRUUvUjNzaFlBWVRIcUpzanlBTTZBN1h2dnJIWFRkOUFBOGpqbVg4VW9DZz09Cg==",
+                                             "url":  "https://raw.githubusercontent.com/abtpltd/RocketSalesDesktop-updates/master/releases/0.3.2/RocketSales-Desktop-0.3.2-setup.exe"
                                          }
                   }
 }
